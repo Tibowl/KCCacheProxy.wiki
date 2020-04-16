@@ -1,4 +1,5 @@
 # Installation and setup
+[Here's a video](https://youtu.be/Dog1zKAAWeI) that shows how to install it in <90s.
 - [Application Setup](#setup): Installation and setup for the proxy application
 - [Browser/Viewer Setup](#browserviewer-setup): Browser-specific setup to set proxy
 
