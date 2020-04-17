@@ -50,6 +50,7 @@ Some of these are also in UI. You'll need to restart the proxy to apply these ch
 `gameVersionOverwrite`, see [Overwrite game version](#overwrite-game-version)
 
 ### Hidden settings
+`checkForUpdates`, automatically check for updates  
 `serverIP`, server IP to be used when running `gameVersionOverwrite` on `kca` and when running preloader  
 `preloadOnStart`, automatically run preloader when starting proxy  
 `showPreloadButton`, show button to run preloader on demand  
