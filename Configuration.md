@@ -53,5 +53,5 @@ Some of these are also in UI. You'll need to restart the proxy to apply these ch
 `checkForUpdates`, automatically check for updates  
 `serverIP`, server IP to be used when running `gameVersionOverwrite` on `kca` and when running preloader  
 `preloadOnStart`, automatically run preloader when starting proxy  
-`showPreloadButton`, show button to run preloader on demand  
+`showExtraButtons`, show extra buttons to: run preloader on demand, create cache diff dumps  
 `preloader`, settings of preloader  
