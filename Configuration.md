@@ -7,6 +7,11 @@ Some settings can be changed in UI, while some others (more advanced ones) are o
 
 Changes port at which proxy server is running. Change it if it conflicts with another application. Will also need to be changed in viewer/browser you are using. Changes apply after clicking on `Save` and restarting the application.
 
+### Hostname
+**Default**: `127.0.0.1`.
+
+Changes hostname at which proxy server is running. Change if you know what you are doing. Changes apply after clicking on `Save` and restarting the application.
+
 ### Cache location
 **Default**: `default`, which should resolve to `%appdata%/KCCacheProxy/ProxyData/cache/`
 
@@ -42,6 +47,7 @@ Some of these are also in UI. You'll need to restart the proxy to apply these ch
 
 ### UI settings
 `port`, see [Port](#port)  
+`hostname`, see [Hostname](#hostname)  
 `cacheLocation`, see [Cache location](#cache-location)  
 `startHidden`, see [Start in system tray](#start-in-system-tray)  
 `disableBrowserCache`, see [Disable browser caching](#disable-browser-caching)  
