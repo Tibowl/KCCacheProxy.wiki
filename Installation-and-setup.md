@@ -49,8 +49,8 @@ Click on `Import cache dump` button, select the zip and wait. There should be ou
 
 ## Updating
 ### Game/Cache
-Game files should be automatically updated on the fly. No need to redownload a cache dump. Unless you need to update the IP block bypass, you can choose to either connect once with VPN, or replace some files from the minimum cache dump available in the [GitHub releases](https://github.com/Tibowl/KCCacheProxy/releases).  
-Note: do **NOT** replace cached.json with the one from minimum cache! Doing so will make the proxy forget about all other cached files.
+Game files should be automatically updated on the fly. No need to redownload the full cache dump. There should be regular differential cache dumps being released to keep your copy up to date. See [Using cache dumps](#using-cache-dumps) for more information.  
+If you are having trouble entering after a maint/game didn't update properly. See [FAQ/Game didn't update](FAQ#game-didnt-update).
 
 ### Proxy
 If you want to update the proxy, just re-run the Setup. If you're running node version and installed via git, run `git pull` and restart proxy. Otherwise unzip and restart proxy.
