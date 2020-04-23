@@ -9,7 +9,7 @@ It's recommended that you start out from a cache dump. You can download the late
 ### Setup for Windows (with UI)
 0. Go to [Releases](https://github.com/Tibowl/KCCacheProxy/releases) and download the Setup.exe
 1. Run this file, this will set up automatic startup on windows and some icons.
-2. Optionally, you can import the minimal cache required to bypass from the UI. You can also change the location to store cache. If you changed the cache folder, you can reload the cached files with the `Reload cache` button.
+2. You can also change the location to store cache (click on save). Optionally (but recommended), you can import the minimal cache required to bypass from the UI. See [Using cache dumps](#using-cache-dumps) for more information about using the full one.
 3. Depending on browser/viewer used, set it up to use `localhost:8081` as HTTP proxy. [Below are some details](#browserviewer-setup)) on how to do it for some viewers/chrome.
 
 #### Upgrading from v1
@@ -30,9 +30,27 @@ Install like above. Then in the UI you can set the cache location. You can move 
 
 **NOTE** for technical people: You can **NOT** run both the preloader and proxy server at the same time, unless you run the preloader via the proxy on startup.
 
+## Using cache dumps
+You can download the latest one from [MEGA](https://mega.nz/#F!sOwClABa!yHldyYZr2MBqhTNYEupztg) (should be a bit over ~4GB). Download the latest full one and the latest differential one for that full one. I'll try to release full ones every once in a while, and differentials to the latest full dump every bigger maint.  
+
+### Minimum cache dump
+Just click the button in the UI
+
+### Full cache dumps
+- Method A:
+  - See [Differential cache dumps](#differential-cache-dumps), this might take a bit longer than the other method, but should be easier.
+- Method B:
+  - Extract these to some folder. If you are using the same folder as your cache, try not to play the game, since it can overwrite the metadata required for the cache to work (you can just re-extract `cached.json` from zip if you did).
+  - Set the cache folder to the folder you extracted to from the UI and click on `Save`. If it's the same as existing one, click on `Reload Cache`. 
+  - The stats at top should indicate that you have thousands of files cached of around >4GB total. If this isn't the case, try re-extracting `cached.json` to the cache folder and click on `Reload cache`
+
+### Differential cache dumps
+Click on `Import cache dump` button, select the zip and wait. There should be output in `Proxy log` at end. 
+
 ## Updating
 ### Game/Cache
-Game files should be automatically updated on the fly. No need to redownload a cache dump. Unless you need to update the IP block bypass, you can choose to either connect once with VPN, or replace some files from the minimum cache dump available in the [GitHub releases](https://github.com/Tibowl/KCCacheProxy/releases). Note: do **NOT** replace cached.json with the one from minimum cache! Doing so will make the proxy forget about all other cached files.
+Game files should be automatically updated on the fly. No need to redownload a cache dump. Unless you need to update the IP block bypass, you can choose to either connect once with VPN, or replace some files from the minimum cache dump available in the [GitHub releases](https://github.com/Tibowl/KCCacheProxy/releases).  
+Note: do **NOT** replace cached.json with the one from minimum cache! Doing so will make the proxy forget about all other cached files.
 
 ### Proxy
 If you want to update the proxy, just re-run the Setup. If you're running node version and installed via git, run `git pull` and restart proxy. Otherwise unzip and restart proxy.
