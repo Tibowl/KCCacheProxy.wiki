@@ -1,0 +1,26 @@
+# Setting up
+Enable `Enable assets modifier` and click on save in the UI. This will show another section titled `Assets modifier` under the Settings. You can click on `Add a patcher` to add a mod. Select the `x.mod.json` file. You might need to clear browser cache to see them ingame. The assets it will replace will be loaded from `x`; relative to the folder of `x.mod.json` (put them next to each-other). Click on `Pre-patch ALL assets` to patch the currently cached assets. This may take a minute and will patch all files currently in cache that need to be patched and save these. Files will be patched on-the-fly if the patched cache is outdated. These patched files will be cached in your cache folder, under `_patched/`.
+
+# Creating a mod
+## Metadata
+Create a file with the extension `.mod.json` and a folder with the same name as the file (without .mod.json).  
+For example:  
+![Example](https://i.imgur.com/AQWQ8of.png)
+
+This .mod.json file contains the name, version and the author(s) of the mod. For example:
+```json
+{
+    "name": "Example",
+    "version": "0.0.1",
+    "authors": ["YourName"]
+}
+```
+You can now add your mod via the `Add a patcher` button. 
+
+## Assets replacement / folder structure
+Find the file you are looking for in your cache folder. Let's say you want to replace a sprite in `kcs2/img/album/album_main.png`. You can extract the individual images from these spritesheets with the `Extract a spritesheet` under Tools (first select the .png to split, then the folder to extract to). Inside your folder create the same path to the spritesheet as it is with your cache, and create a folder for your image. For example: create `kcs2/img/album/album_main.png/`. You can choose to either create the folders `original` and `patched` or start the filenames with `original` and `patched`. In the `original` you put the unedited assets, in the `patched` the edited ones.
+
+![Original/patched](https://i.imgur.com/vACTNF9.png)  
+**TIP**: If you plan on editing multiple files in a spritesheet, it'll be recommended to keep the same alphabetical order as the ID's in the spritesheet, this will optimize the patching a bit.
+
+After adding an asset, click on `Reload mod data` to load these in the patcher. You can click on `Pre-patch ALL assets` to patch these. The patched versions will be stored in `_patched/` of your cache folder. 
