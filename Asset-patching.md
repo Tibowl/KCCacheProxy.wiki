@@ -1,3 +1,5 @@
+A way to have stable asset modifications.
+
 # Setting up
 Enable `Enable assets modifier` and click on save in the UI. This will show another section titled `Assets modifier` under the Settings. You can click on `Add a patcher` to add a mod. Select the `x.mod.json` file. You might need to clear browser cache to see them ingame. The assets it will replace will be loaded from `x`; relative to the folder of `x.mod.json` (put them next to each-other). Click on `Pre-patch ALL assets` to patch the currently cached assets. This may take a minute and will patch all files currently in cache that need to be patched and save these. Files will be patched on-the-fly if the patched cache is outdated. These patched files will be cached in your cache folder, under `_patched/`.
 
