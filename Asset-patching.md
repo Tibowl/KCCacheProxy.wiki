@@ -1,7 +1,15 @@
 A way to have stable asset modifications.
 
 # Setting up
-Enable `Enable assets modifier` and click on save in the UI. This will show another section titled `Assets modifier` under the Settings. You can click on `Add a patcher` to add a mod. Select the `x.mod.json` file. You might need to clear browser cache to see them ingame. The assets it will replace will be loaded from `x`; relative to the folder of `x.mod.json` (put them next to each-other). Click on `Pre-patch ALL assets` to patch the currently cached assets. This may take a minute and will patch all files currently in cache that need to be patched and save these. Files will be patched on-the-fly if the patched cache is outdated. These patched files will be cached in your cache folder, under `_patched/`.
+Enable `Enable assets modifier` and click on save in the UI. This will show another section titled `Assets modifier` under the Settings. You can click on `Add a patcher` to add a mod. Select the `x.mod.json` file. You might need to clear browser cache to see them ingame.  
+Click on `Pre-patch ALL assets` to patch the currently cached assets. This may take a minute and will patch all files currently in cache that need to be patched and save these.  
+The assets it will replace will be loaded from `x`; relative to the folder of `x.mod.json` (put them next to each-other). Files will be patched on-the-fly if the patched cache is outdated. These patched files will be cached in your cache folder, under `_patched/`.
+
+# Public mods
+Send a message if you want yours listed here.
+- [English Patch](https://github.com/InochiPM/kcs2-EN-Patch) by InochiPM
+- [Fixes](https://mega.nz/file/ZDw1GC6I#iU7nHDz7GmzlTSYiPom-RNDqd-RmJj4Wz1Taz2h5oOE) by me - fixes 6-5 airbase offset
+- [Example mod](https://mega.nz/file/pGoHQIAI#TM3LunDk2bLC3N-aItEAyiFuCJfb-Ev3qo1FyR9MkMw) - result of steps below
 
 # Creating a mod
 ## Metadata
