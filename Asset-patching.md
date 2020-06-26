@@ -8,7 +8,7 @@ The assets it will replace will be loaded from `x`; relative to the folder of `x
 # Public mods
 Send a message if you want yours listed here.
 - [English Patch](https://github.com/InochiPM/kcs2-EN-Patch) by InochiPM
-- [Fixes](https://mega.nz/file/ZDw1GC6I#iU7nHDz7GmzlTSYiPom-RNDqd-RmJj4Wz1Taz2h5oOE) by me - fixes 6-5 airbase offset
+- [Fixes](https://mega.nz/file/ASpzDJpQ#A_f333R-wdzOSzZLOSMV9UfiT6UhO0ppfohgJTzyE4w) by me - fixes maintenance screen not showing, 6-5 airbase offset
 - [Example mod](https://mega.nz/file/pGoHQIAI#TM3LunDk2bLC3N-aItEAyiFuCJfb-Ev3qo1FyR9MkMw) - result of steps below
 
 # Creating a mod
