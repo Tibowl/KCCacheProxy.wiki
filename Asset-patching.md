@@ -27,6 +27,15 @@ This .mod.json file contains the name, version and the author(s) of the mod. For
 ```
 You can now add your mod via the `Add a patcher` button. 
 
+### Optional metadata
+Since v2.6.0, mods can have their website/main page linked in the UI. As well as have an blinking "update available" button.
+These can be defined with the following:
+- `url`: URL to open when clicking `Open website` button. Button is hidden when not defined. (Heavily recommended)
+- `updateUrl`: URL to check for updates. This should point to the raw .mod.json file. (Required for update checking)
+- `downloadUrl`: URL to open when clicking the update available button. (Optional, otherwise uses `url`).
+
+When clicking the `Update available` button, the urls fetched from `updateUrl` will be prioritized above the local ones. 
+
 ## Assets replacement / folder structure
 Find the file you are looking for in your cache folder. Let's say you want to replace a sprite in `kcs2/img/album/album_main.png`. You can extract the individual images from these spritesheets with the `Extract a spritesheet` under Tools (first select the .png to split, then the folder to extract to). Inside your folder create the same path to the spritesheet as it is with your cache, and create a folder for your image. For example: create `kcs2/img/album/album_main.png/`. You can choose to either create the folders `original` and `patched` or start the filenames with `original` and `patched`. The rest of the filename must match (`original/test.png` will be replaced by `patched/test.png`). In the `original` you put the unedited assets, in the `patched` the edited ones.
 
