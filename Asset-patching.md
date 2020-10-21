@@ -8,6 +8,7 @@ The assets it will replace will be loaded from `x`; relative to the folder of `x
 # Public mods
 Send a message if you want yours listed here.
 - [English Patch](https://github.com/InochiPM/KanColle-English-Patch-KCCP) by InochiPM and Oradimi
+- [Kantai 3D](https://github.com/laplamgor/kantai3d-kccp-patcher) (adds 3D secretaries) by laplamgor
 - [Fixes](https://github.com/Tibowl/KCFixes) by me - fixes maintenance screen not showing, 6-5 airbase offset
 - [Example mod](https://mega.nz/file/pGoHQIAI#TM3LunDk2bLC3N-aItEAyiFuCJfb-Ev3qo1FyR9MkMw) - result of steps below
 
