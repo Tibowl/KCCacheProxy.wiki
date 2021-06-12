@@ -66,12 +66,13 @@ Below are some instructions for some viewers/browsers available
 [With pictures](https://github.com/planetarian/KCDocumentation/blob/master/KCCacheProxy.md#enabling-proxy-for-chromekc3)
 
 1. To use this in chrome, an extension like [Proxy SwitchyOmega](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif)
-2. Import some settings by:
-    1. Open options of said extension (from drop down menu)
-    2. Go to `Import/Export`
-    3. Enter `https://raw.githubusercontent.com/Tibowl/KCCacheProxy/master/misc/OmegaOptions.bak` in `Restore from online`
-    4. Click on `Restore`. [Preview](https://i.imgur.com/LkFFooX.png)
-3. Close the options tab and enable the `Auto Switch` profile in the dropdown menu. [Preview](https://i.imgur.com/Z32Ga5J.png)
+2. Open options of said extension (from drop down menu)
+3. Open the default `proxy` profile (or create a new one if you want)
+4. Set up the profile as follow: [Screenshot](https://i.imgur.com/CAOZFu7.png)
+    1. Click on `Show Advanced`
+    2. Change the top protocol to `DIRECT`
+    3. In the the `http://` row: set Protocol to `HTTP`, Server to `localhost` and Port to `8081`
+5. Close the options tab and enable the `proxy` profile (or whatever you named it) in the dropdown menu. [Preview](https://i.imgur.com/he6Mvr5.png)
 
 ### Electronic Observer
 1. Open settings via File -> Settings.
