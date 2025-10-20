@@ -63,16 +63,16 @@ Below are some instructions for some viewers/browsers available
 - [Poi](#poi)
 
 ### Chrome proxy setup
-[With pictures](https://github.com/planetarian/KCDocumentation/blob/master/KCCacheProxy.md#enabling-proxy-for-chromekc3)
+[With pictures (outdated)](https://github.com/planetarian/KCDocumentation/blob/master/KCCacheProxy.md#enabling-proxy-for-chromekc3)
 
-1. To use this in chrome, an extension like [Proxy SwitchyOmega](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif)
-2. Open options of said extension (from drop down menu)
-3. Open the default `proxy` profile (or create a new one if you want)
-4. Set up the profile as follow: [Screenshot](https://i.imgur.com/CAOZFu7.png)
-    1. Click on `Show Advanced`
-    2. Change the top protocol to `DIRECT`
-    3. In the the `http://` row: set Protocol to `HTTP`, Server to `localhost` and Port to `8081`
-5. Close the options tab and enable the `proxy` profile (or whatever you named it) in the dropdown menu. [Preview](https://i.imgur.com/he6Mvr5.png)
+1. To use this in chromium-based browsers, install [KCProxifier](https://github.com/planetarian/KCProxifier)
+2. Open the KCProxifier icon, set the hostname/port to the same as your KCCP, click 'Enable', and save.
+
+### damecon-browser
+[Damecon](https://github.com/planetarian/damecon-browser) has KCCP integrated directly into the application. Just go to the Settings->Proxy page, enable the proxy, and set the mode to `kccp-internal`.
+
+## Other platforms
+Note: The following instructions may not work as of the KanColle HTTPS update
 
 ### Electronic Observer
 1. Open settings via File -> Settings.
