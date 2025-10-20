@@ -65,8 +65,11 @@ Below are some instructions for some viewers/browsers available
 ### Chrome proxy setup
 [With pictures (outdated)](https://github.com/planetarian/KCDocumentation/blob/master/KCCacheProxy.md#enabling-proxy-for-chromekc3)
 
-1. To use this in chromium-based browsers, install [KCProxifier](https://github.com/planetarian/KCProxifier)
-2. Open the KCProxifier icon, set the hostname/port to the same as your KCCP, click 'Enable', and save.
+To use this in chromium-based browsers, install the [KCProxifier](https://github.com/planetarian/KCProxifier) browser extension.
+1. Download the files from the KCProxifier repo, extracting the zip to a folder if you choose that method
+2. Enable developer mode in your browser's extensions page
+3. Click "Load unpacked" and navigate to KCProxifier's (extracted) folder location
+4. Open the KCProxifier icon in your browser, set the hostname/port to the same as your KCCP, click 'Enable', and save.
 
 ### damecon-browser
 [Damecon](https://github.com/planetarian/damecon-browser) has KCCP integrated directly into the application. Just go to the Settings->Proxy page, enable the proxy, and set the mode to `kccp-internal`.
