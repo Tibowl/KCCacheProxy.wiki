@@ -31,7 +31,7 @@ Install like above. Then in the UI you can set the cache location. You can move 
 **NOTE** for technical people: You can **NOT** run both the preloader and proxy server at the same time, unless you run the preloader via the proxy on startup.
 
 ## Using cache dumps
-You can download the latest one from [shizuru.piro.moe/kccp/](http://shizuru.piro.moe/kccp/) or [Oradimi's MEGA](https://mega.nz/folder/x2IE1J5D#G4C6C34SCPYsN-cTq6Tdwg). Full one should be a bit over ~4GB. Download the latest full one (if needed) and the latest differential one for that full one. I'll try to release full ones every once in a while, and differentials to the latest full dump every bigger maint.  
+You can download the latest one from [tsunkit.net/kccp/](https://tsunkit.net/kccp/) or [Oradimi's MEGA](https://mega.nz/folder/x2IE1J5D#G4C6C34SCPYsN-cTq6Tdwg). Full one should be a bit over ~4GB. Download the latest full one (if needed) and the latest differential one for that full one. I'll try to release full ones every once in a while, and differentials to the latest full dump every bigger maint.  
 
 ### Minimum cache dump
 Just click the button in the UI
