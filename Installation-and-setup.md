@@ -4,7 +4,7 @@
 - [Browser/Viewer Setup](#browserviewer-setup): Browser-specific setup to set proxy
 
 ## Setup
-It's recommended that you start out from a cache dump. You can download the latest one from [shizuru.piro.moe/kccp/](http://shizuru.piro.moe/kccp/) or [Oradimi's MEGA](https://mega.nz/folder/x2IE1J5D#G4C6C34SCPYsN-cTq6Tdwg) (should be a bit over ~5GB). If you just want the minimal files required for the gadget server block since 2020-02-25, they are included in the new versions of the proxy.
+It's recommended that you start out from a cache dump. You can download the latest one from [tsunkit.net/kccp/](https://tsunkit.net/kccp/) or [Oradimi's MEGA](https://mega.nz/folder/x2IE1J5D#G4C6C34SCPYsN-cTq6Tdwg) (should be a bit over ~5GB). If you just want the minimal files required for the gadget server block since 2020-02-25, they are included in the new versions of the proxy.
 
 ### Setup for Windows (with UI)
 0. Go to [Releases](https://github.com/Tibowl/KCCacheProxy/releases) and download the Setup.exe
